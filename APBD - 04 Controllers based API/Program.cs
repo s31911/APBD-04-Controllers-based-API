@@ -1,3 +1,5 @@
+using APBD___04_Controllers_based_API;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
@@ -18,4 +20,8 @@ app.UseAuthorization();
 
 app.MapControllers();
 
+// add dev data
+Database.SeedDatabase();
+
 app.Run();
+
